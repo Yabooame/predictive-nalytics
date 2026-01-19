@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Data and Output directories (keep structure, ignore contents)
+output/*.png
+output/*.json
+data/*.csv
+!data/sample_*.csv
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API Keys (if stored in files)
+*_api_key.txt
+.env
+*.env
+
+# Temporary files
+*.tmp
+*.log
+
